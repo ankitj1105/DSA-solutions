@@ -21,7 +21,7 @@ package DSA.two_pointer;
 }*/
 
 //REVERSE AN INTEGER ARRAY USING WHILE LOOP
-import java.util.*;
+/*import java.util.*;
 public class Reverse_Array {
     public static void main(String[]args){
         int[]arr = {7,8,9};
@@ -37,6 +37,42 @@ public class Reverse_Array {
         for(int e :arr){
             System.out.print(e + " ");
         }
+    }
+}*/
+//REVERSE AN STRING ARRAY USING FOR LOOP IN TWO POINTERS APPROACH
+/*import java.util.*;
+public class Reverse_Array {
+    public static void main(String[]args){
+        String[]name = {"Ankit","kumar","Jha"};
+        for(int left=0,right=name.length-1;left<right;left++,right--){
+            String temp =null;
+            temp = name[left];
+            name[left]=name[right];
+            name[right]=temp;
+
+
+        }
+        for(String n :name){
+            System.out.print(n+" ");}
+    }
+}*/
+//REVERSE A STRING ARRAY USING WHILE LOOP IN TWO POINTERS APPROACH
+import java.util.*;
+public class Reverse_Array {
+    static void main() {
+        String[] name ={"BOSS","is","Back"};
+        int left =0 ,right=name.length-1;
+        String temp = null;
+        while(left<right){
+            temp = name[left];
+            name[left]=name[right];
+            name[right] = temp;
+            left++;right--;
+        }
+        for(String e:name){
+            System.out.print(e+ " ");
+        }
+
     }
 }
 
